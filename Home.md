@@ -14,5 +14,5 @@ These links point to the original information contained in the DYM printed manua
 These links provide more detailed information
 
 * [Raspberry Pi's Documentation](https://www.raspberrypi.org/documentation/)
-* [Raspberry Pi's Projects]()
+* [Raspberry Pi's Projects](https://projects.raspberrypi.org/en/)
 * [Adafruit's Raspberry Pi Lessons](https://learn.adafruit.com/series/learn-raspberry-pi)

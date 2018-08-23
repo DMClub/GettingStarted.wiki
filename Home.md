@@ -1,6 +1,5 @@
-Welcome to the Getting Started wiki!
 
-These links point to the original information contained in the DYM printed manual...
+These links point to the original information contained in the DYM (Dallas Young Makers) printed manual:
 
 * [Raspberry Pi - Getting Started](https://projects.raspberrypi.org/en/projects/raspberry-pi-getting-started)
 * [Raspberry Pi - Demo Programs](https://projects.raspberrypi.org/en/projects/demo-programs)
@@ -13,7 +12,7 @@ These links point to the original information contained in the DYM printed manua
 * [Getting Started with Minecraft Pi - Worksheet](https://github.com/raspberrypilearning/getting-started-with-minecraft-pi/blob/master/worksheet.md)
 * [Getting Started with Minecraft Pi - Lesson](https://projects.raspberrypi.org/en/projects/getting-started-with-minecraft-pi)
 
-These links provide more detailed information
+These links provide more lessons, how-to guides, and projects:
 
 * [Raspberry Pi's Documentation](https://www.raspberrypi.org/documentation/)
 * [Raspberry Pi's Projects](https://projects.raspberrypi.org/en/)

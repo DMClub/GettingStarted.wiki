@@ -6,6 +6,8 @@ These links point to the original information contained in the DYM printed manua
 * [Raspberry Pi - Demo Programs](https://projects.raspberrypi.org/en/projects/demo-programs)
 * [Treebeard's Unix Cheat Sheet](https://www.rain.org/~mkummel/unix.html)
 * [Adafruit's Raspberry Pi Lesson 3. Network Setup](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/overview)
+* [Raspberry Pi - Setting up chat network on two Raspberry Pis](https://www.raspberrypi.org/learning/networking-lessons/lesson-1/worksheet/)
+* [Getting Started with Scratch](https://github.com/raspberrypilearning/getting-started-with-scratch/blob/master/worksheet.md)
 
 These links provide more detailed information
 
